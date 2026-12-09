@@ -1,0 +1,6 @@
+{
+  "name": "RosyGlow",
+  "description": "Real-time rosy pink skin smoothing and brightening beauty camera",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

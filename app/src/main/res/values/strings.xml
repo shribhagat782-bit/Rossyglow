@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">RosyGlow</string>
+    <string name="permission_title">RosyGlow Beauty Camera</string>
+    <string name="permission_subtitle">Unlock live silky skin smoothing and rosy-pink fairness the instant your camera opens. Every snap saves straight to your gallery.</string>
+    <string name="permission_enable_button">Open Beauty Camera</string>
+    <string name="permission_settings_button">Allow in Settings</string>
+    <string name="permission_denied_hint">Camera access was denied. Please enable Camera permission in App Settings to use live beauty effects.</string>
+    <string name="saved_to_gallery">Saved to Gallery</string>
+    <string name="comparing_original">Original View</string>
+    <string name="gallery_title">RosyGlow Gallery</string>
+    <string name="gallery_empty_title">No Photos Yet</string>
+    <string name="gallery_empty_subtitle">Capture a rosy-pink portrait and it will appear here right away.</string>
+    <string name="delete_photo_title">Delete Photo?</string>
+    <string name="delete_photo_message">This will permanently remove the photo from your gallery.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_share">Share</string>
+    <string name="action_reset">Reset</string>
+    <string name="cd_shutter">Take rosy beauty photo</string>
+    <string name="cd_flip_camera">Switch front or back camera</string>
+    <string name="cd_compare">Hold to compare original camera</string>
+    <string name="cd_ring_light">Toggle soft pink ring light</string>
+    <string name="cd_timer">Toggle capture countdown timer</string>
+    <string name="cd_gallery">Open saved photos gallery</string>
+    <string name="cd_tune">Toggle beauty intensity sliders</string>
+    <string name="cd_back">Go back</string>
+</resources>
